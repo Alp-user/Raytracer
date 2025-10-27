@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Debug Raytracer(LLDB)",
+      "program": "${workspaceFolder}/raytracer",
+      "args": [
+        "../test_scenes/inputs/simple.xml"
+      ],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Raytracer"
+    }
+  ]
+}

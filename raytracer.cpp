@@ -59,10 +59,10 @@ int main(int argc, char* argv[])
     cylinder1.axis = axis;
     cylinder1.height = 5.0f;
     
-    float collision1 = scene.intersect_sphere(ray1, sphere1);
-    float collision2 = scene.intersect_plane(ray1, plane1);
-    float collision3 = scene.intersect_face(ray1, face1);
-    float collision4 = scene.intersect_cylinder(ray1, cylinder1);
+    // float collision1 = scene.intersect_sphere(ray1, sphere1);
+    // float collision2 = scene.intersect_plane(ray1, plane1);
+    // float collision3 = scene.intersect_face(ray1, face1);
+    // float collision4 = scene.intersect_cylinder(ray1, cylinder1);
 
 
 

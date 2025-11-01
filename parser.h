@@ -6,6 +6,7 @@
 #include <cfloat>
 #include <limits>
 #include <tuple>
+#include <iostream>
 
 
 #define MESH 0
@@ -219,18 +220,18 @@ namespace parser
       void construct_bvh_iterative();
       const Vec3f& get_vertex(int id) const;
 
-      float intersect_triangle(const Ray& ray, const Triangle& triangle) const;//finds t value if intersection, 0 if no intersection
-      float intersect_face(const Ray& ray, const Face& face) const;
+      float intersect_triangle(const Ray& ray, const Triangle& triangle, bool primary) const;//finds t value if intersection, 0 if no intersection
+      float intersect_face(const Ray& ray, const Face& face, bool primary) const;
       float intersect_cylinder(const Ray& ray, const Cylinder& cylinder) const;
-      float intersect_plane(const Ray& ray, const Plane& plane) const;
+      float intersect_plane(const Ray& ray, const Plane& plane, bool primary) const;
       bool intersect_bounding_plane(const Ray& ray, const BoundingBox& box, int face) const;
       float intersect_sphere(const Ray& ray, const Sphere& sphere) const;
       float intersect_cylinder_disk(const Ray& ray, const Cylinder& disk, const Vec3f& disk_center) const;
       bool bounding_volume_check(const Ray& ray, const BoundingBox& box) const;
       std::vector<int> bvhs_collided(const Ray& ray) const;
       float bvh_object_intersected(const Ray& ray) const;
-      tuple<int, bool,float> one_intersected(const Ray& ray,const std::vector<int>& bvhs) const;
-      tuple<int, bool,float> ray_hits(const Ray& ray) const;
+      tuple<int, bool,float> one_intersected(const Ray& ray,const std::vector<int>& bvhs, bool primary) const;
+      tuple<int, bool,float> ray_hits(const Ray& ray, bool primary) const;
       Vec3f cylinder_normal(const Vec3f& point, int cylinder_id) const;
       
   };

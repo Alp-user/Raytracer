@@ -7,7 +7,7 @@
       "name": "Debug Raytracer(LLDB)",
       "program": "${workspaceFolder}/raytracer",
       "args": [
-        "../test_scenes/inputs/simple.xml"
+        "../test_scenes/inputs/cylinders.xml"
       ],
       "cwd": "${workspaceFolder}",
       "preLaunchTask": "Build Raytracer"
